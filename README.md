@@ -258,3 +258,11 @@ No ads, no accounts, no analytics, nothing for sale. If this library is useful t
 ## Licence
 
 The **texts** are public domain. Our **typesetting, covers, catalogue records and metadata** are released under [CC0 1.0](LICENSE) — a library that gates its own catalogue behind a licence has misunderstood the assignment. Attribution to each source edition stays on every record, permanently. See [NOTICE.md](NOTICE.md) for what came from where.
+
+---
+
+## Support
+
+**Sponsor:** [GitHub Sponsors](https://github.com/sponsors/drsamonline) · [Ko-fi](https://ko-fi.com/matneo) · [PayPal](https://paypal.me/drsohilmomin?locale.x=en_GB&country.x=IN) · [books](https://www.amazon.com/stores/author/B08ZT331LY/allbooks) · UPI `drsohilboi@ybl` — free, offline, no account
+
+Nothing is gated behind it: no accounts, no tracking.
