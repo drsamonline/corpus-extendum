@@ -2,6 +2,12 @@
 
 # Corpus Extendum
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="corpus-extendum — The public domain, properly shelved — a free library of out-of-copyright books, readable in the page as PDF, EPUB or text. No accounts, no tracking, no paywall." width="100%">
+</p>
+<!-- visual:end -->
+
 **The public domain, properly shelved.**
 
 A free library of out-of-copyright books. Read them in the page as a PDF, an EPUB or plain text; download anything; keep it forever. No accounts, no tracking, no paywall — because the copyright has expired, not because someone is being generous.
